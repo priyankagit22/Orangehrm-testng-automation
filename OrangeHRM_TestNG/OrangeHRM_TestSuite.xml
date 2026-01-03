@@ -1,0 +1,36 @@
+<suite name="OrangeHRM Test Suite">
+ 
+	<test name="Admin Login TestCase with valid credentials">
+	<parameter name="adminuid" value="Admin"></parameter>
+	<parameter name="adminpwd" value="Qedge123!@#"></parameter>
+		<classes>
+			<class name="orangehrm.testcases.AdminLoginTestwithValidCredentials"></class>
+		</classes>	
+	</test>
+
+	<test name="Admin Login TestCase with invalid credentials">
+	<parameter name="uid" value=""></parameter>
+	<parameter name="pwd" value=""></parameter>
+		<classes>
+			<class name="orangehrm.testcases.AdminLoginTestwithInvalidCredentials"></class>
+		</classes>	
+	</test>	
+	
+	<test name="New Employee Registration TestCase with Valid Inputs">
+	<parameter name="fname" value="Dileep"></parameter>
+	<parameter name="lname" value="Demo"></parameter>	
+		<classes>
+			<class name="orangehrm.testcases.EmployeeRegTestwithValidInputs"></class>
+		</classes>
+	</test>
+	
+	<test name="New User Registration Test for Registered Employees">
+	<parameter name="role" value="ESS"></parameter>
+	<parameter name="empname" value="Dileep Demo"></parameter>
+	<parameter name="uname" value="Dileep"></parameter>
+	<parameter name="pword" value="Qedge123!@#"></parameter>
+		<classes>
+			<class name="orangehrm.testcases.UserRegTestwithValidInputs"></class>
+		</classes>
+	</test>
+</suite>

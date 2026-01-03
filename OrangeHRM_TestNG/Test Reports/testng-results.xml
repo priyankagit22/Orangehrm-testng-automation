@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-08T09:52:28 IST" name="OrangeHRM Test Suite" finished-at="2025-11-08T09:52:52 IST" duration-ms="24060">
+    <groups>
+    </groups>
+    <test started-at="2025-11-08T09:52:28 IST" name="Admin Login TestCase with valid credentials" finished-at="2025-11-08T09:52:33 IST" duration-ms="5171">
+      <class name="orangehrm.testcases.AdminLoginTestwithValidCredentials">
+        <test-method signature="checkAdminLogin(java.lang.String,java.lang.String)[pri:0, instance:orangehrm.testcases.AdminLoginTestwithValidCredentials@82de64a]" started-at="2025-11-08T09:52:28 IST" name="checkAdminLogin" finished-at="2025-11-08T09:52:33 IST" duration-ms="5132" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Qedge123!@#]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkAdminLogin -->
+      </class> <!-- orangehrm.testcases.AdminLoginTestwithValidCredentials -->
+    </test> <!-- Admin Login TestCase with valid credentials -->
+    <test started-at="2025-11-08T09:52:33 IST" name="Admin Login TestCase with invalid credentials" finished-at="2025-11-08T09:52:33 IST" duration-ms="190">
+      <class name="orangehrm.testcases.AdminLoginTestwithInvalidCredentials">
+        <test-method signature="checkAdminLogin(java.lang.String,java.lang.String)[pri:0, instance:orangehrm.testcases.AdminLoginTestwithInvalidCredentials@65c7a252]" started-at="2025-11-08T09:52:33 IST" name="checkAdminLogin" finished-at="2025-11-08T09:52:33 IST" duration-ms="187" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkAdminLogin -->
+      </class> <!-- orangehrm.testcases.AdminLoginTestwithInvalidCredentials -->
+    </test> <!-- Admin Login TestCase with invalid credentials -->
+    <test started-at="2025-11-08T09:52:33 IST" name="New Employee Registration TestCase with Valid Inputs" finished-at="2025-11-08T09:52:41 IST" duration-ms="7963">
+      <class name="orangehrm.testcases.EmployeeRegTestwithValidInputs">
+        <test-method is-config="true" signature="adminLogin()[pri:0, instance:orangehrm.testcases.EmployeeRegTestwithValidInputs@2794eab6]" started-at="2025-11-08T09:52:33 IST" name="adminLogin" finished-at="2025-11-08T09:52:34 IST" duration-ms="1322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adminLogin -->
+        <test-method signature="checkEmpReg(java.lang.String,java.lang.String)[pri:0, instance:orangehrm.testcases.EmployeeRegTestwithValidInputs@2794eab6]" started-at="2025-11-08T09:52:34 IST" name="checkEmpReg" finished-at="2025-11-08T09:52:40 IST" duration-ms="5504" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Dileep]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Demo]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkEmpReg -->
+        <test-method is-config="true" signature="adminLogout()[pri:0, instance:orangehrm.testcases.EmployeeRegTestwithValidInputs@2794eab6]" started-at="2025-11-08T09:52:40 IST" name="adminLogout" finished-at="2025-11-08T09:52:41 IST" duration-ms="1131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adminLogout -->
+      </class> <!-- orangehrm.testcases.EmployeeRegTestwithValidInputs -->
+    </test> <!-- New Employee Registration TestCase with Valid Inputs -->
+    <test started-at="2025-11-08T09:52:41 IST" name="New User Registration Test for Registered Employees" finished-at="2025-11-08T09:52:52 IST" duration-ms="10666">
+      <class name="orangehrm.testcases.UserRegTestwithValidInputs">
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:orangehrm.testcases.UserRegTestwithValidInputs@1c7696c6]" started-at="2025-11-08T09:52:23 IST" name="launchApp" finished-at="2025-11-08T09:52:28 IST" duration-ms="4988" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method is-config="true" signature="adminLogin()[pri:0, instance:orangehrm.testcases.UserRegTestwithValidInputs@1c7696c6]" started-at="2025-11-08T09:52:41 IST" name="adminLogin" finished-at="2025-11-08T09:52:42 IST" duration-ms="1362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adminLogin -->
+        <test-method signature="checkUserReg(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:orangehrm.testcases.UserRegTestwithValidInputs@1c7696c6]" started-at="2025-11-08T09:52:42 IST" name="checkUserReg" finished-at="2025-11-08T09:52:51 IST" duration-ms="8149" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ESS]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Dileep Demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Dileep]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Qedge123!@#]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkUserReg -->
+        <test-method is-config="true" signature="adminLogout()[pri:0, instance:orangehrm.testcases.UserRegTestwithValidInputs@1c7696c6]" started-at="2025-11-08T09:52:51 IST" name="adminLogout" finished-at="2025-11-08T09:52:52 IST" duration-ms="1152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adminLogout -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:orangehrm.testcases.UserRegTestwithValidInputs@1c7696c6]" started-at="2025-11-08T09:52:52 IST" name="closeApp" finished-at="2025-11-08T09:52:52 IST" duration-ms="332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- orangehrm.testcases.UserRegTestwithValidInputs -->
+    </test> <!-- New User Registration Test for Registered Employees -->
+  </suite> <!-- OrangeHRM Test Suite -->
+</testng-results>
